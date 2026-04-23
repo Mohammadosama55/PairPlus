@@ -1,6 +1,6 @@
 # BRAINSTORM AI
 
-AURA AI is a full-stack conversational assistant built with React, Express, MongoDB, and Google/Groq generative AI services. It supports user authentication, a personal memory vault, streamed AI chat responses, and voice-enabled assistant interactions.
+Brainstorm AI is a full-stack conversational assistant built with React, Express, MongoDB, and Google/Groq generative AI services. It supports user authentication, a personal memory vault, streamed AI chat responses, and voice-enabled assistant interactions.
 
 ## Features
 
